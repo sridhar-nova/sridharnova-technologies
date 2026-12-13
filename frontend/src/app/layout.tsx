@@ -5,7 +5,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "SridharNova Technologies | Digital Solutions",
+    default: "SridharNova Technologies | Web & Software Development Company",
     template: "%s | SridharNova Technologies",
   },
   icons: {

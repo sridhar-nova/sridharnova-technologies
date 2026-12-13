@@ -1,9 +1,10 @@
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: false,
   partialPrefetching: false,
+
   turbopack: {
     rules: {
       "*.css": {
@@ -11,6 +12,22 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "www.sridharnova.com",
+          },
+        ],
+        destination: "https://sridharnova.com/:path*",
+        permanent: true,
+      },
+    ];
   },
 };
 
