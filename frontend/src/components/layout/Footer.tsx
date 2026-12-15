@@ -163,7 +163,7 @@ export default function Footer() {
             >
               <span className="relative block h-[85px] w-[300px] sm:h-[100px] sm:w-[340px]">
                 <Image
-                  src="/images/monogram.png"
+                  src="/images/monogram.webp"
                   alt="SridharNova Technologies"
                   fill
                   priority

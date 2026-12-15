@@ -285,7 +285,7 @@ function Hero() {
             >
               <div className="relative aspect-[16/9] min-h-[300px] overflow-hidden rounded-[24px] sm:min-h-[450px] sm:rounded-[36px] lg:min-h-[570px]">
                 <Image
-                  src="/images/team_3.png"
+                  src="/images/team_3.webp"
                   alt="SridharNova Technologies"
                   fill
                   priority
@@ -419,7 +419,7 @@ function StorySection() {
                   className="relative aspect-[16/7] min-h-[190px]"
                 >
                   <Image
-                    src="/images/team_1.jfif"
+                    src="/images/team_1.webp"
                     alt="Creative collaboration and technology"
                     fill
                     sizes="(max-width: 1024px) 100vw, 60vw"
@@ -844,7 +844,7 @@ function Collaboration() {
               <div className="absolute -bottom-5 -right-5 h-[75%] w-[75%] rounded-[32px] border border-brand-gold/35 sm:-bottom-7 sm:-right-7" />
               <div className="relative aspect-[4/4.3] overflow-hidden rounded-[28px] sm:rounded-[36px]">
                 <Image
-                  src="/images/team_2.jfif"
+                  src="/images/team_2.webp"
                   alt="SridharNova Technologies team collaboration"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"

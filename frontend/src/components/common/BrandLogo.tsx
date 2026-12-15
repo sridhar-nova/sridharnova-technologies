@@ -3,8 +3,8 @@
 
 import Image from "next/image";
 import { useTheme } from "next-themes";
-import logoblack from "../../../public/images/logo_black.png";
-import logowhite from "../../../public/images/logo_white.png";
+import logoblack from "../../../public/images/logo_black.webp";
+import logowhite from "../../../public/images/logo_white.webp";
 
 interface BrandLogoProps {
   width?: number;

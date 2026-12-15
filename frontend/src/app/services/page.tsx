@@ -617,7 +617,7 @@ export default function ServicesPage() {
 
                     <div className="relative flex h-32 w-32 flex-col items-center justify-center rounded-full border border-[#C6A66B]/50 bg-[#2B2F36] shadow-[0_0_60px_rgba(198,166,107,0.12)]">
                       <Image
-                        src="/images/monogram.png"
+                        src="/images/monogram.webp"
                         alt="SridharNova Technologies"
                         fill
                         priority

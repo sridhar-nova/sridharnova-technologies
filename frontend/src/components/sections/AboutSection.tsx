@@ -129,7 +129,7 @@ export default function AboutSection() {
 
             <div className="relative aspect-[4/4.5] overflow-hidden rounded-[24px] bg-surface-secondary sm:rounded-[30px]">
               <Image
-                src="/images/team_1.jfif"
+                src="/images/team_1.webp"
                 alt="The team behind SridharNova Technologies"
                 fill
                 priority={false}
